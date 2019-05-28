@@ -1,6 +1,6 @@
 # Welcome to the MySense wiki!
 ## Description
-Software Infrastructure or framework for managing environmental sensors and data aquisition
+Software Infrastructure or framework for managing environmental sensors and data acquisition
 
 ## Goal
 Provide a generalised dynamic Open Source based infrastructure to allow:
@@ -10,7 +10,7 @@ Provide a generalised dynamic Open Source based infrastructure to allow:
 * data storage and archiving
 * access for free visualisation
 * free availability  of the data
-* free availability of all software (GPLV4 license)
+* free availability of all software (GPLV3 license)
 
 ## Scripts
 <img src="images/sensorkit-176.42.png" align=right width=250>
@@ -19,8 +19,12 @@ Scripts have been tested on Raspberry Pi (2 and 3) running Wheezy and Jessie Deb
 Scripts have a -h (help) option. With no arguments the script will be started in interactive mode. Arguments: *start*, *status*, *stop*.
 
 ### Support scripts
-* MyLed.py: control the Pi with button to poweroff and put it in wifi WPA mode. Pi will set up a wifi access point `MySense` if no internet connectivity could be established via wifi or LAN.
-* MyDisplayServer.py, a display service: messages received will be shown on a tiny Adafruit display.
+There are 2 main trees:
+* sensorkit running on Pi controller with I2C and USB sensors (WiFi/UTP internet connectivity)
+* sensorkit running on PyCom / LoPy controller with TTL and I2C based sensors (LoRaWan internet connectivity
+
+* MyLed.py: control the Pi with button to power off and put it in wifi WPA mode. Pi will set up a wifi access point `MySense` if no internet connectivity could be established via wifi or LAN.
+* MyDisplayServer.py, a display service: messages received will be shown on a tiny Adafruit oled display.
 # MySense architecture
 MySense overview:
 <img src="images/MySense-logo.png" align=left width=150>
